@@ -1,0 +1,131 @@
+{% extends 'resume/base.html' %}
+{% load static %}
+
+{% block title %}Projects{% endblock %}
+{% block body_class %}bg-light{% endblock %}
+
+{% block content %}
+<!-- Projects Section-->
+<section class="py-5">
+    <div class="container px-5 mb-5">
+        <div class="text-center mb-5">
+            <h1 class="display-5 fw-bolder mb-0">
+                <span class="text-gradient d-inline">Projects</span>
+            </h1>
+            <p class="text-muted mt-2 mb-0">Some of my recent works and practice projects.</p>
+        </div>
+
+        <div class="row gx-5 justify-content-center">
+            <div class="col-lg-11 col-xl-9 col-xxl-8">
+
+                <!-- Project 1 -->
+                <div class="card overflow-hidden shadow rounded-4 border-0 mb-5">
+                    <div class="card-body p-0">
+                        <div class="d-flex align-items-stretch">
+                            <div class="p-5 w-100">
+                                <h2 class="fw-bolder">Online Shop API</h2>
+                                <p class="text-muted mb-3">
+                                    REST API for products, categories, carts, and orders.
+                                </p>
+
+                                <ul class="mb-4">
+                                    <li>Django REST Framework</li>
+                                    <li>JWT authentication</li>
+                                    <li>PostgreSQL / SQLite</li>
+                                </ul>
+
+                                <div class="d-flex gap-2 flex-wrap">
+                                    <span class="badge bg-primary">DRF</span>
+                                    <span class="badge bg-secondary">JWT</span>
+                                    <span class="badge bg-dark">PostgreSQL</span>
+                                </div>
+
+                                <!-- GitHub link bo'lsa shu yerga yozasan -->
+                                <!-- <a class="btn btn-outline-dark btn-sm mt-4" href="https://github.com/..." target="_blank">GitHub</a> -->
+                            </div>
+
+                            <!-- Right image -->
+                            <div class="bg-dark d-flex align-items-center justify-content-center" style="min-width: 300px;">
+                               <img class="img-fluid" src="{% static 'assets/shop.png' %}" alt="Online Shop API">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="card overflow-hidden shadow rounded-4 border-0 mb-5">
+                    <div class="card-body p-0">
+                        <div class="d-flex align-items-stretch">
+                            <div class="p-5 w-100">
+                                <h2 class="fw-bolder">ERP Panel</h2>
+                                <p class="text-muted mb-3">
+                                    Admin panel for managing inventory, users, and operations.
+                                </p>
+
+                                <ul class="mb-4">
+                                    <li>Django Admin / Custom Admin</li>
+                                    <li>Role-based access (permissions)</li>
+                                    <li>CRUD modules</li>
+                                </ul>
+
+                                <div class="d-flex gap-2 flex-wrap">
+                                    <span class="badge bg-primary">Django</span>
+                                    <span class="badge bg-secondary">RBAC</span>
+                                    <span class="badge bg-dark">CRUD</span>
+                                </div>
+                            </div>
+
+                            <div class="bg-dark d-flex align-items-center justify-content-center" style="min-width: 300px;">
+                               <img class="img-fluid" src="{% static 'assets/erp.png' %}" alt="ERP Panel">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="card overflow-hidden shadow rounded-4 border-0">
+                    <div class="card-body p-0">
+                        <div class="d-flex align-items-stretch">
+                            <div class="p-5 w-100">
+                                <h2 class="fw-bolder">Telegram Bot</h2>
+                                <p class="text-muted mb-3">
+                                    Bot for notifications and simple automation (orders, updates, reminders).
+                                </p>
+
+                                <ul class="mb-4">
+                                    <li>Python</li>
+                                    <li>Telegram Bot API</li>
+                                    <li>Integration with backend APIs</li>
+                                </ul>
+
+                                <div class="d-flex gap-2 flex-wrap">
+                                    <span class="badge bg-primary">Python</span>
+                                    <span class="badge bg-secondary">Bot</span>
+                                    <span class="badge bg-dark">API</span>
+                                </div>
+                            </div>
+
+                            <div class="bg-dark d-flex align-items-center justify-content-center" style="min-width: 300px;">
+                                <img class="img-fluid" src="{% static 'assets/bot.png' %}" alt="Telegram Bot">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Call to action section-->
+<section class="py-5 bg-gradient-primary-to-secondary text-white">
+    <div class="container px-5 my-5">
+        <div class="text-center">
+            <h2 class="display-4 fw-bolder mb-4">Let’s build something together</h2>
+            <a class="btn btn-outline-light btn-lg px-5 py-3 fs-6 fw-bolder" href="{% url 'contact' %}">
+                Contact me
+            </a>
+        </div>
+    </div>
+</section>
+{% endblock %}
